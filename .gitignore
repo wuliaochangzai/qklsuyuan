@@ -1,0 +1,7 @@
+node_modules/
+.screenshots/
+data/backend-keys.json
+contracts/data/chain-*.json
+*.log
+.DS_Store
+Thumbs.db
